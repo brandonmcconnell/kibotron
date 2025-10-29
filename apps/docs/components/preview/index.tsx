@@ -35,18 +35,18 @@ export const Preview = async ({
 
   const parsedCode = code
     .replace(/@repo\/shadcn-ui\//g, "@/")
-    .replace(/@repo\//g, "@/components/kibo-ui/")
+    .replace(/@repo\//g, "@/components/kibotron/")
 
     // Remove typography import
     .replace(
-      /^import\s+["']@\/components\/ui\/kibo-ui\/typography["'];?\n?/gm,
+      /^import\s+["']@\/components\/ui\/kibotron\/typography["'];?\n?/gm,
       ""
     );
 
   const sourceComponentNames =
     parsedCode
-      .match(/@\/components\/ui\/kibo-ui\/([^'"`]+)/g)
-      ?.map((match) => match.replace("@/components/kibo-ui/", "")) || [];
+      .match(/@\/components\/ui\/kibotron\/([^'"`]+)/g)
+      ?.map((match) => match.replace("@/components/kibotron/", "")) || [];
 
   const sourceComponents: { name: string; source: string }[] = [];
 

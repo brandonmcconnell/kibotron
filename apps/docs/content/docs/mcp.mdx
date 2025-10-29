@@ -34,13 +34,9 @@ Copy and paste this configuration into your MCP config file:
 ```json
 {
   "mcpServers": {
-    "kibo-ui": {
+    "kibotron": {
       "command": "npx",
-      "args": [
-        "-y",
-        "mcp-remote",
-        "https://www.kibo-ui.com/api/mcp/mcp"
-      ]
+      "args": ["-y", "mcp-remote", "https://www.kibotron.com/api/mcp/mcp"]
     }
   }
 }
@@ -65,17 +61,21 @@ You can use Kibo UI alongside other MCP servers:
 ```json
 {
   "mcpServers": {
-    "kibo-ui": {
+    "kibotron": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://www.kibo-ui.com/api/mcp/mcp"]
+      "args": ["-y", "mcp-remote", "https://www.kibotron.com/api/mcp/mcp"]
     },
     "github": {
       "command": "npx",
       "args": ["-y", "@modelcontextprotocol/server-github"]
     },
     "filesystem": {
-      "command": "npx", 
-      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/project"]
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/path/to/project"
+      ]
     }
   }
 }
@@ -97,7 +97,7 @@ Expected response will include current documentation and code examples.
 
 Your AI can suggest appropriate layout components and provide implementation code.
 
-### Styling Guidance  
+### Styling Guidance
 
 > What are the recommended spacing tokens in Kibo UI?
 

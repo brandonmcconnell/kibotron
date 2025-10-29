@@ -1,8 +1,8 @@
 {
-  "name": "kibo-ui",
+  "name": "kibotron",
   "version": "1.1.5",
   "bin": {
-    "kibo-ui": "dist/index.js"
+    "kibotron": "dist/index.js"
   },
   "files": [
     "dist/index.js"

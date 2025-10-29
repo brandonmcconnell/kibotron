@@ -7,7 +7,7 @@ type PoweredByProps = {
 
 const getHostname = (url: string) => {
   if (url.startsWith("/")) {
-    return new URL(url, "https://www.kibo-ui.com").hostname.replace("www.", "");
+    return new URL(url, "https://www.kibotron.com").hostname.replace("www.", "");
   }
 
   const parsedUrl = new URL(url);

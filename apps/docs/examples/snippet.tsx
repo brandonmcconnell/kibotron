@@ -13,14 +13,14 @@ import { useState } from "react";
 
 const commands = [
   {
-    label: "kibo-ui",
+    label: "kibotron",
     icon: HeartIcon,
-    code: "npx kibo-ui@latest add snippet",
+    code: "npx kibotron@latest add snippet",
   },
   {
     label: "shadcn",
     icon: BoxIcon,
-    code: "npx shadcn@latest add https://www.kibo-ui.com/r/snippet.json",
+    code: "npx shadcn@latest add https://www.kibotron.com/r/snippet.json",
   },
 ];
 

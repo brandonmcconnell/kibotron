@@ -5,7 +5,7 @@ import { XIcon } from "lucide-react";
 
 const Example = () => (
   <Pill>
-    #kibo-ui
+    #kibotron
     <PillButton size="icon" variant="ghost">
       <XIcon size={12} />
     </PillButton>

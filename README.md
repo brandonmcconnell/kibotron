@@ -1,8 +1,8 @@
 # Kibo UI
 
 <div>
-  <img src="https://img.shields.io/npm/dy/kibo-ui" alt="" />
-  <img src="https://img.shields.io/npm/v/kibo-ui" alt="" />
+  <img src="https://img.shields.io/npm/dy/kibotron" alt="" />
+  <img src="https://img.shields.io/npm/v/kibotron" alt="" />
   <img src="https://img.shields.io/github/license/shadcnblocks/kibo" alt="" />
 </div>
 
@@ -16,7 +16,7 @@ While shadcn/ui focuses on wrapping primitives from Radix UI, Kibo UI is designe
 
 ## Installation
 
-[Read the docs](https://www.kibo-ui.com/)
+[Read the docs](https://www.kibotron.com/)
 
 ## Contributors
 

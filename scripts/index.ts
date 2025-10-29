@@ -5,7 +5,7 @@ import { spawnSync } from "node:child_process";
 const args = process.argv.slice(2);
 
 if (args.length < 2 || args[0] !== "add") {
-  console.log("Usage: npx kibo-ui add [...packages]");
+  console.log("Usage: npx kibotron add [...packages]");
   process.exit(1);
 }
 
@@ -21,7 +21,7 @@ for (const packageName of packageNames) {
   const url =
     packageName === "ai"
       ? new URL("all.json", "https://registry.ai-sdk.dev/")
-      : new URL(`r/${packageName}.json`, "https://www.kibo-ui.com");
+      : new URL(`r/${packageName}.json`, "https://www.kibotron.com");
 
   const command = `npx -y shadcn@latest add ${url.toString()}`;
 

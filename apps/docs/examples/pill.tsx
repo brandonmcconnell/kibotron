@@ -29,7 +29,7 @@ const Example = () => (
       Approval Status
     </Pill>
     <Pill>
-      #kibo-ui
+      #kibotron
       <PillButton size="icon" variant="ghost">
         <XIcon size={12} />
       </PillButton>

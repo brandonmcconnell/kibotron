@@ -20,18 +20,18 @@ type InstallerProps = {
 };
 
 export const Installer = ({ packageName }: InstallerProps) => {
-  const [value, setValue] = useState("kibo-ui");
+  const [value, setValue] = useState("kibotron");
 
   const commands = {
-    "kibo-ui": {
+    "kibotron": {
       label: "Kibo UI CLI",
       image: kibo,
-      code: `npx kibo-ui add ${packageName}`,
+      code: `npx kibotron add ${packageName}`,
     },
     shadcn: {
       label: "shadcn CLI",
       image: shadcn,
-      code: `npx shadcn add @kibo-ui/${packageName}`,
+      code: `npx shadcn add @kibotron/${packageName}`,
     },
   };
 

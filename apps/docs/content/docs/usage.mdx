@@ -10,14 +10,14 @@ Once a Kibo UI component is installed, you can import it and use it in your appl
 Let’s say you just added an Announcement component (a simple dismissible banner for notifications). You might use it as follows:
 
 ```tsx title="Hero.tsx"
-'use client';
+"use client";
 
 import {
   Announcement,
   AnnouncementTag,
   AnnouncementTitle,
-} from '@/components/kibo-ui/announcement';
-import { ArrowUpRightIcon } from 'lucide-react';
+} from "@/components/kibotron/announcement";
+import { ArrowUpRightIcon } from "lucide-react";
 
 const Hero = () => (
   <>
@@ -25,7 +25,10 @@ const Hero = () => (
       <AnnouncementTag>Latest update</AnnouncementTag>
       <AnnouncementTitle>
         New feature added
-        <ArrowUpRightIcon size={16} className="shrink-0 text-muted-foreground" />
+        <ArrowUpRightIcon
+          size={16}
+          className="shrink-0 text-muted-foreground"
+        />
       </AnnouncementTitle>
     </Announcement>
     {/* The rest of your page... */}

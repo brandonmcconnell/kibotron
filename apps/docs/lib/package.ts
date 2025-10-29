@@ -50,7 +50,7 @@ export const getPackage = async (packageName: string) => {
       type: "registry:ui",
       path: file.name,
       content,
-      target: `components/kibo-ui/${packageName}/${file.name}`,
+      target: `components/kibotron/${packageName}/${file.name}`,
     });
   }
 
@@ -65,7 +65,7 @@ export const getPackage = async (packageName: string) => {
   for (const dep of kiboDependencies) {
     const pkg = dep.replace("@repo/", "");
 
-    registryDependencies.push(`https://www.kibo-ui.com/r/${pkg}.json`);
+    registryDependencies.push(`https://www.kibotron.com/r/${pkg}.json`);
   }
 
   const css: RegistryItem["css"] = {};

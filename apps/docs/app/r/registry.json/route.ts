@@ -20,7 +20,7 @@ export const GET = async (_: NextRequest) => {
 
   const response: Registry = {
     name: "Kibo UI Registry",
-    homepage: "https://www.kibo-ui.com/",
+    homepage: "https://www.kibotron.com/",
     items: [],
   };
 
